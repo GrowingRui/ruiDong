@@ -21,6 +21,7 @@
 
 - Artificial Intelligence
 - Machine Learning
+- Deep Learning
 - Software Development
 - AI Agents
 
